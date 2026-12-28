@@ -120,10 +120,9 @@ s{color:var(--sub);text-decoration-color:var(--or);text-decoration-thickness:2px
 <div class="card a" style="padding:26px 34px;height:232px"><div class="lab">포인랩 4INLAB</div><div class="t" style="margin:10px 0 18px;font-size:30px">산업 현장의 문제를 인공지능으로 해결</div><div style="display:flex;gap:10px;flex-wrap:wrap"><span class="chip">품질 검사</span><span class="chip">생산 일정</span><span class="chip">안전 감시</span><span class="chip">제조 AI 플랫폼 AXIN</span></div></div>
 <div class="card a" style="--d:1;padding:26px 34px;height:232px"><div class="lab">Ailien</div><div class="t" style="margin:10px 0 12px;font-size:30px">현장 질문에 DB와 문서로 답하는 챗봇</div><div class="p">수량은 재고 DB에서, 정비 방법은 매뉴얼에서 찾아 근거와 함께 답합니다.</div></div></div>
 <div class="card k" data-s="2" style="margin-top:20px;padding:22px 34px;display:grid;grid-template-columns:230px 1fr;align-items:center"><div class="lab" style="font-size:24px">과제를 준 이유</div><div class="t" style="font-size:28px">찾아보지 않고 답하거나, 다른 판의 매뉴얼을 고를 때가 있었습니다.</div></div>
-<div data-s="3" style="margin-top:22px"><div class="lab" style="margin-bottom:12px">지켜야 할 조건</div><div class="grid" style="grid-template-columns:repeat(3,1fr);gap:20px">
+<div data-s="3" style="margin-top:22px"><div class="lab" style="margin-bottom:12px">지켜야 할 조건</div><div class="grid" style="grid-template-columns:1fr 1fr;gap:22px">
 <div class="card" style="padding:18px 28px"><div class="t" style="font-size:27px">유료 API 사용 불가</div><div class="p" style="font-size:21px;margin-top:4px">직접 실행할 수 있는 모델만</div></div>
-<div class="card" style="padding:18px 28px"><div class="t" style="font-size:27px">자료 외부 반출 금지</div><div class="p" style="font-size:21px;margin-top:4px">매뉴얼과 질문은 서버 안에서만</div></div>
-<div class="card" style="padding:18px 28px"><div class="t" style="font-size:27px">운영 DB 연결 없음</div><div class="p" style="font-size:21px;margin-top:4px">재고는 교육용 품목으로 확인</div></div></div></div>
+<div class="card" style="padding:18px 28px"><div class="t" style="font-size:27px">자료 외부 반출 금지</div><div class="p" style="font-size:21px;margin-top:4px">매뉴얼과 질문은 서버 안에서만</div></div></div></div>
 <div class="src">회사 소개: 포인랩 공식 홈페이지</div></section>
 
 <section class="sl"><div class="top"><span class="pill"><i></i>과제 소개</span>판단 모델이 필요한 이유</div>
@@ -152,7 +151,7 @@ s{color:var(--sub);text-decoration-color:var(--or);text-decoration-thickness:2px
 <div class="grid" data-s="3" style="grid-template-columns:repeat(3,1fr);margin-top:36px">
 <div class="card k" style="padding:24px 30px"><div class="lab">판단 모델이 맡음</div><div class="t" style="margin:8px 0 6px;font-size:27px">업무, 품목, 파일과 도면 종류</div><div class="p" style="font-size:21px">확실하지 않으면 되묻거나 보류</div></div>
 <div class="card " style="padding:24px 30px"><div class="lab">규칙과 기존 기능이 맡음</div><div class="t" style="margin:8px 0 6px;font-size:27px">권한, 매뉴얼 판, 재고 숫자</div><div class="p" style="font-size:21px">판은 질문대로, 숫자는 DB에서 가져옴</div></div>
-<div class="card " style="padding:24px 30px"><div class="lab">이번 범위에서 뺌</div><div class="t" style="margin:8px 0 6px;font-size:27px">생산량, 설비 가동률</div><div class="p" style="font-size:21px">보안상 운영 DB를 연결하지 않음</div></div></div></section>
+<div class="card " style="padding:24px 30px"><div class="lab">이번 범위에서 뺌</div><div class="t" style="margin:8px 0 6px;font-size:27px">생산량, 설비 가동률</div><div class="p" style="font-size:21px">재고와 매뉴얼 질문에 집중</div></div></div></section>
 
 <section class="sl"><div class="top"><span class="pill"><i></i>1차 · Laya</span>1차 미팅 전</div>
 <h2>제약 안에서 고른 모델이 <em>Laya</em>였습니다<span class="dot">.</span></h2>
@@ -221,10 +220,10 @@ s{color:var(--sub);text-decoration-color:var(--or);text-decoration-thickness:2px
 <div class="card a" style="--d:2"><u>C</u><div class="t">“원점 복귀 타이밍 차트 보여줘”</div><div class="p">글 답에 매뉴얼 그림까지 함께</div></div>
 <div class="card a" style="--d:2"><u>D</u><div class="t">“그럼 CAM FOLLOWER는?”</div><div class="p">앞 재고 질문에 이어서 답함</div></div>
 <div class="card a" style="--d:3"><u>E</u><div class="t">일부만 보이는 도면 넣기</div><div class="p">보류한 이유를 보고 사람이 확정</div></div></div>
-<div class="a" style="--d:5;margin-top:32px;display:flex;gap:16px"><button class="live" id="cmpopen">다섯 과제 전후 비교</button><a class="live g" href="http://127.0.0.1:18102/api/v1/judge-demo#A" target="demo">팀 앱 열기</a><button class="live g" id="vopen">기능별 녹화본</button></div>
-<div id="vid"><video controls muted preload="metadata" playsinline></video><div class="r"><span data-v="cmp" style="margin-right:14px">실제 챗봇 두 개에 같은 질문을 동시에 보낸 화면</span><button data-v="cmp" data-t="0.1">A 재고</button><button data-v="cmp" data-t="25.8">B 문서</button><button data-v="cmp" data-t="55.2">C 그림</button><button data-v="cmp" data-t="75.0">D 후속</button><button data-v="cmp" data-t="114.8">E 파일</button><button data-v="cmp" data-t="148.3">정리</button><span data-v="all" style="margin-right:14px">PC 시험본 녹화, 값은 연습용</span><button data-v="all" data-t="6">챗봇</button><button data-v="all" data-t="38">A 재고</button><button data-v="all" data-t="98">B 문서</button><button data-v="all" data-t="143">C 그림</button><button data-v="all" data-t="202">D 후속</button><button data-v="all" data-t="257">E 파일</button><button id="vclose">닫기</button></div></div></section>
+<div class="a" style="--d:5;margin-top:32px;display:flex;gap:16px"><button class="live" id="cmpopen">다섯 과제 전후 비교</button><a class="live g" href="http://127.0.0.1:18102/api/v1/judge-demo#A" target="demo">팀 앱 열기</a></div>
+<div id="vid"><video controls muted preload="metadata" playsinline></video><div class="r"><span data-v="cmp" style="margin-right:14px">실제 챗봇 두 개에 같은 질문을 동시에 보낸 화면</span><button data-v="cmp" data-t="0.1">A 재고</button><button data-v="cmp" data-t="25.8">B 문서</button><button data-v="cmp" data-t="55.2">C 그림</button><button data-v="cmp" data-t="75.0">D 후속</button><button data-v="cmp" data-t="114.8">E 파일</button><button data-v="cmp" data-t="148.3">정리</button><button id="vclose">닫기</button></div></div></section>
 
-<section class="sl"><div class="top"><span class="pill"><i></i>최종 성과 A</span>재고 품목 매핑 · 교육용 품목 · 실제 팀 챗봇 100문항</div>
+<section class="sl"><div class="top"><span class="pill"><i></i>최종 성과 A</span>재고 품목 매핑 · 실제 팀 챗봇 100문항</div>
 <h2>재고 정답률이 <em>48%에서 98%</em>로 올랐습니다<span class="dot">.</span></h2>
 <div class="grid" style="grid-template-columns:860px 1fr;gap:40px;margin-top:36px">
 <div class="card a" style="padding:30px 36px"><div class="key" style="margin-bottom:28px"><span><i></i>원래 챗봇</span><span class="x"><i></i>JEV 판단 켬</span><span style="margin-left:auto;font-weight:500">정답률</span></div><div class="bars" style="gap:32px">
@@ -322,7 +321,7 @@ let raf=0; function dots(s){ cancelAnimationFrame(raf); const c=s.querySelector(
   const t0=performance.now(); const draw=t=>{ const e=(t-t0)/1000; g.clearRect(0,0,W,H); for(const [x,y,on] of P){ const w=Math.sin(x*.011+y*.007-e*1.1)*.5+.5; let r,al; if(px){const k=Math.min(1,Math.max(0,e*1.5-(H-y)/H));r=on?2+4.6*k+w*1.1*k:1.5;al=on?.35+.65*k:.2}else{r=1.2+w*w*4.2;al=.18+w*.5} g.globalAlpha=al;g.fillStyle=on||!px?"#ff4f01":"#77777d";g.beginPath();g.arc(x,y,r,0,7);g.fill()} if(!calm||e<.05)raf=requestAnimationFrame(draw)};
   if(calm){draw(t0+5000);cancelAnimationFrame(raf)}else raf=requestAnimationFrame(draw)}
 /* 시연 영상 */
-const V=document.querySelector("video"),VB=document.getElementById("vid"); if(V){const B=[...VB.querySelectorAll("[data-t]")],close=()=>{V.pause();VB.classList.remove("on")}; const play=(k,f)=>e=>{if(!V.src.endsWith(f))V.src=f;VB.querySelectorAll("[data-v]").forEach(b=>b.style.display=b.dataset.v===k?"":"none");VB.classList.add("on");V.muted=k!=="cmp";V.volume=.5;e.target.blur();V.play().catch(()=>{V.muted=true;V.play().catch(()=>{})})}; document.getElementById("cmpopen").onclick=play("cmp","assets/compare.mp4"); document.getElementById("vopen").onclick=play("all","assets/demo.mp4"); document.getElementById("vclose").onclick=close; addEventListener("keydown",e=>{if(e.key==="Escape")close()}); window.closeVideo=close;
+const V=document.querySelector("video"),VB=document.getElementById("vid"); if(V){const B=[...VB.querySelectorAll("[data-t]")],close=()=>{V.pause();VB.classList.remove("on")}; const play=(k,f)=>e=>{if(!V.src.endsWith(f))V.src=f;VB.querySelectorAll("[data-v]").forEach(b=>b.style.display=b.dataset.v===k?"":"none");VB.classList.add("on");V.muted=k!=="cmp";V.volume=.5;e.target.blur();V.play().catch(()=>{V.muted=true;V.play().catch(()=>{})})}; document.getElementById("cmpopen").onclick=play("cmp","assets/compare.mp4"); const vo=document.getElementById("vopen"); if(vo)vo.onclick=play("all","assets/demo.mp4"); document.getElementById("vclose").onclick=close; addEventListener("keydown",e=>{if(e.key==="Escape")close()}); window.closeVideo=close;
   B.forEach(b=>b.onclick=()=>{V.currentTime=+b.dataset.t;V.play();b.blur()}); V.addEventListener("timeupdate",()=>{let k=null;B.forEach(b=>{if(b.style.display!=="none"&&V.currentTime>=+b.dataset.t-.2)k=b});B.forEach(b=>b.classList.toggle("cur",b===k))})}
 document.fonts.ready.then(()=>show(...fromHash()));
 </script></body></html>
